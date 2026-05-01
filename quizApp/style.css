@@ -1,0 +1,56 @@
+body {
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.quiz-box {
+    background: #2c2c3e;
+    padding: 25px;
+    border-radius: 12px;
+    width: 350px;
+    color: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    animation: fadeIn 0.5s;
+}
+
+#options div {
+    background: #3b3b5a;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#options div:hover {
+    background: #5a5a8c;
+}
+
+.correct { background: #28a745 !important; }
+.wrong { background: #dc3545 !important; }
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: #6c63ff;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
